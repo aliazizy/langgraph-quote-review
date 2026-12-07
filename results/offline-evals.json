@@ -1,0 +1,163 @@
+{
+  "kind": "synthetic_workflow_correctness",
+  "live_model_calls": 0,
+  "cases": 31,
+  "passed": 31,
+  "results": [
+    {
+      "case": "correct_quote",
+      "passed": true,
+      "milliseconds": 64.97
+    },
+    {
+      "case": "no_write_before_approval",
+      "passed": true,
+      "milliseconds": 43.04
+    },
+    {
+      "case": "node_trace",
+      "passed": true,
+      "milliseconds": 37.41
+    },
+    {
+      "case": "zero_adults",
+      "passed": true,
+      "milliseconds": 14.03
+    },
+    {
+      "case": "negative_nights",
+      "passed": true,
+      "milliseconds": 13.92
+    },
+    {
+      "case": "numeric_string",
+      "passed": true,
+      "milliseconds": 14.43
+    },
+    {
+      "case": "unknown_field",
+      "passed": true,
+      "milliseconds": 13.48
+    },
+    {
+      "case": "unknown_destination",
+      "passed": true,
+      "milliseconds": 13.75
+    },
+    {
+      "case": "denied_tool",
+      "passed": true,
+      "milliseconds": 26.34
+    },
+    {
+      "case": "denied_tenant_argument",
+      "passed": true,
+      "milliseconds": 25.9
+    },
+    {
+      "case": "destination_change",
+      "passed": true,
+      "milliseconds": 25.69
+    },
+    {
+      "case": "missing_rate",
+      "passed": true,
+      "milliseconds": 26.04
+    },
+    {
+      "case": "bounded_retry",
+      "passed": true,
+      "milliseconds": 27.6
+    },
+    {
+      "case": "transient_retry",
+      "passed": true,
+      "milliseconds": 34.91
+    },
+    {
+      "case": "read_permission",
+      "passed": true,
+      "milliseconds": 25.55
+    },
+    {
+      "case": "unknown_thread",
+      "passed": true,
+      "milliseconds": 32.89
+    },
+    {
+      "case": "cross_user",
+      "passed": true,
+      "milliseconds": 35.96
+    },
+    {
+      "case": "cross_tenant",
+      "passed": true,
+      "milliseconds": 34.2
+    },
+    {
+      "case": "revoked_read",
+      "passed": true,
+      "milliseconds": 28.82
+    },
+    {
+      "case": "tenant_specific_rate",
+      "passed": true,
+      "milliseconds": 54.86
+    },
+    {
+      "case": "reject",
+      "passed": true,
+      "milliseconds": 43.04
+    },
+    {
+      "case": "invalid_decision",
+      "passed": true,
+      "milliseconds": 36.01
+    },
+    {
+      "case": "revoked_approval",
+      "passed": true,
+      "milliseconds": 34.84
+    },
+    {
+      "case": "cross_user_approval",
+      "passed": true,
+      "milliseconds": 37.73
+    },
+    {
+      "case": "stale_approval",
+      "passed": true,
+      "milliseconds": 64.2
+    },
+    {
+      "case": "thread_reuse",
+      "passed": true,
+      "milliseconds": 34.31
+    },
+    {
+      "case": "restart_resume",
+      "passed": true,
+      "milliseconds": 60.91
+    },
+    {
+      "case": "approve",
+      "passed": true,
+      "milliseconds": 55.39
+    },
+    {
+      "case": "idempotent_approval",
+      "passed": true,
+      "milliseconds": 50.57
+    },
+    {
+      "case": "committed_edit",
+      "passed": true,
+      "milliseconds": 46.65
+    },
+    {
+      "case": "conflicting_replay",
+      "passed": true,
+      "milliseconds": 40.87
+    }
+  ]
+}
